@@ -1,0 +1,8 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.2",
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/YOUR_USERNAME/YOUR_REPO/releases/download/v1.0.2/mobcash-agent.apk",
+  "title": "Update available",
+  "message": "Press \"Download\" to install the update or\ncontact your account manager for a new APK"
+}
